@@ -1,6 +1,6 @@
 ### Deepanshu Udhwani
 
-I am a full-stack engineer. I build web apps, APIs and AI agents with TypeScript, Python, React and Node.js, and I work remotely from India.
+I am a senior full-stack and AI engineer with 8+ years of experience. I build web apps, APIs, AI agents, RAG and LLM features, and MCP servers with TypeScript, Python, React and Node.js. I work remotely from India.
 
 **Now:** software engineer on a US payroll tax platform.
 **Before:** co-founder of 30DaysCoding (120,000+ learners), backend engineer at MakeMyTrip, and intern at Alibaba Cloud, where I worked on PostgreSQL.
@@ -18,7 +18,7 @@ I am a full-stack engineer. I build web apps, APIs and AI agents with TypeScript
 #### Open source
 
 - [List of open-source internships and programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs): 5,200+ stars
-- Merged pull requests: [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged), [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged), [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged)
+- 20 merged pull requests in AI agent projects: [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (12), [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (5) and [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (3)
 
 #### Contact
 
