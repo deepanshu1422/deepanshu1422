@@ -1,16 +1,25 @@
-### Hi there 👋
+### Deepanshu Udhwani
 
-<!--
-**deepanshu1422/deepanshu1422** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a full-stack engineer. I build web apps, APIs and AI agents with TypeScript, Python, React and Node.js, and I work remotely from India.
 
-Here are some ideas to get you started:
+**Now:** software engineer on a US payroll tax platform.
+**Before:** co-founder of 30DaysCoding (120,000+ learners), backend engineer at MakeMyTrip, and intern at Alibaba Cloud, where I worked on PostgreSQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Projects you can try
+
+| Project | What it does | Built with | Links |
+|---|---|---|---|
+| Agent Triage Desk | Answers support tickets from a help center, shows its sources, and waits for a person to approve risky actions | TypeScript, Mastra | [demo](https://agent-triage-desk.vercel.app) · [code](https://github.com/deepanshu1422/agent-triage-desk) · [video](https://youtu.be/dtYC3KSBCY8) |
+| Dev Match Ranker | Ranks developers against a job description and explains each ranking | TypeScript, React | [demo](https://dev-match-ranker.vercel.app) · [code](https://github.com/deepanshu1422/dev-match-ranker) · [video](https://youtu.be/5Pz7_D3duB8) |
+| Manuscript Copilot | Finds continuity mistakes in a book and quotes the lines that prove them | Vue 3, Node.js | [demo](https://manuscript-copilot.vercel.app) · [code](https://github.com/deepanshu1422/manuscript-copilot) · [video](https://youtu.be/FeDk80G9_Jg) |
+| Enrich Pipeline | Looks up details for large contact lists, with retries and rate limits | Go, Redis, PostgreSQL | [demo](https://enrich-pipeline-go.vercel.app) · [code](https://github.com/deepanshu1422/enrich-pipeline-go) · [video](https://youtu.be/qMOTU1kiBsA) |
+| facebook-pixel-pro | Sends Meta Pixel events from the browser and the server without counting them twice | TypeScript | [npm](https://www.npmjs.com/package/facebook-pixel-pro) · [code](https://github.com/deepanshu1422/facebook-pixel-pro) |
+
+#### Open source
+
+- [List of open-source internships and programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs): 5,200+ stars
+- Merged pull requests: [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged), [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged), [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged)
+
+#### Contact
+
+[LinkedIn](https://www.linkedin.com/in/deepanshu-udhwani) · [Email](mailto:deepanshu1422@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~01df2c98c2dd28798a)
