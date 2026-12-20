@@ -1,6 +1,6 @@
 ### Deepanshu Udhwani
 
-I am a senior full-stack and AI engineer with 8+ years of experience, including freelance work during my degree. I build web apps, APIs, AI agents, RAG and LLM features, and MCP servers with TypeScript, Python, React and Node.js. I work remotely from India.
+I am a senior full-stack and AI engineer with 8+ years of experience, including freelance work during my degree. I build web apps, APIs, AI agents, RAG and LLM features, and MCP servers with TypeScript, Python, React, Node.js, PostgreSQL and AWS. I work remotely from India.
 
 **Now:** I build AI agents and integrations for a US payroll tax platform: an agent that fills state tax registration forms (tested on 36 state websites), an MCP server with 37 tools, and integrations with 12 state tax systems.
 **Before:** co-founder of 30DaysCoding (120,000+ learners), backend engineer at MakeMyTrip, and intern at Alibaba Cloud, where I worked on PostgreSQL.
@@ -13,12 +13,12 @@ I am a senior full-stack and AI engineer with 8+ years of experience, including 
 | Dev Match Ranker | Ranks developers against a job description and explains each ranking | TypeScript, React | [demo](https://dev-match-ranker.vercel.app) · [code](https://github.com/deepanshu1422/dev-match-ranker) · [video](https://youtu.be/5Pz7_D3duB8) |
 | Manuscript Copilot | Finds continuity mistakes in a book and quotes the lines that prove them | Vue 3, Node.js | [demo](https://manuscript-copilot.vercel.app) · [code](https://github.com/deepanshu1422/manuscript-copilot) · [video](https://youtu.be/FeDk80G9_Jg) |
 | Enrich Pipeline | Looks up details for large contact lists, with retries and rate limits | Go, Redis, PostgreSQL | [demo](https://enrich-pipeline-go.vercel.app) · [code](https://github.com/deepanshu1422/enrich-pipeline-go) · [video](https://youtu.be/qMOTU1kiBsA) |
-| facebook-pixel-pro | Sends Meta Pixel events from the browser and the server without counting them twice | TypeScript | [npm](https://www.npmjs.com/package/facebook-pixel-pro) · [code](https://github.com/deepanshu1422/facebook-pixel-pro) |
+| facebook-pixel-pro | Sends Meta Pixel events from the browser and the server without counting them twice. 2,870 npm downloads in the last year | TypeScript | [npm](https://www.npmjs.com/package/facebook-pixel-pro) · [code](https://github.com/deepanshu1422/facebook-pixel-pro) |
 
 #### Open source
 
 - [List of open-source internships and programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs): 5,200+ stars
-- 20 merged pull requests in AI agent projects: [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (12), [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (5) and [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (3)
+- 20 merged pull requests in AI agent projects: [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (12), [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (5) and [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (3). One example: [several schedules per routine](https://github.com/elie222/rakazo/pull/217) in Rakazo
 
 #### Contact
 
