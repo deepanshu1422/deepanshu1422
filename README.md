@@ -20,8 +20,8 @@ I am a senior full-stack and AI engineer with 8+ years of experience, including 
 - [List of open-source internships and programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs): 5,200+ stars
 - 20 merged pull requests in AI agent projects:
   - [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 12 merged. Fixes for restarts, backups and updates. Example: [a message queued before a restart no longer stays stuck](https://github.com/dreamshiftdev/dreamshift/pull/2254)
-  - [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 5 merged. Network isolation and clean shutdown. Example: [several schedules per routine](https://github.com/elie222/rakazo/pull/217)
-  - [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 3 merged. Approval state and a server rendering fix. Example: [stopping an answer now closes its approval card](https://github.com/tensorpass/aiconnect/pull/435)
+  - [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 5 merged. Network isolation, several schedules per routine and clean shutdown. Example: [several schedules per routine](https://github.com/elie222/rakazo/pull/217)
+  - [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 3 merged. Two approval card fixes and a server rendering fix. Example: [stopping an answer now closes its approval card](https://github.com/tensorpass/aiconnect/pull/435)
 
 #### Tools
 
