@@ -18,7 +18,7 @@ I am a senior full-stack and AI engineer with 8+ years of experience, including 
 #### Open source
 
 - [List of open-source internships and programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs): 5,200+ stars
-- 20 merged pull requests in AI agent projects:
+- 20 merged pull requests in AI agent projects. I find the bug, write a failing test, fix it and go through review:
   - [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 12 merged. Fixes for restarts, backups and updates. Example: [a message queued before a restart no longer stays stuck](https://github.com/dreamshiftdev/dreamshift/pull/2254)
   - [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 5 merged. Network isolation, several schedules per routine and clean shutdown. Example: [several schedules per routine](https://github.com/elie222/rakazo/pull/217)
   - [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 3 merged. Two approval card fixes and a server rendering fix. Example: [stopping an answer now closes its approval card](https://github.com/tensorpass/aiconnect/pull/435)
@@ -29,4 +29,4 @@ TypeScript, Python, Go, SQL, React, Next.js, Node.js, FastAPI, Django, PostgreSQ
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/deepanshu-udhwani) · [Email](mailto:deepanshu1422@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~01df2c98c2dd28798a)
+[LinkedIn](https://www.linkedin.com/in/deepanshu-udhwani) · [deepanshu1422@gmail.com](mailto:deepanshu1422@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~01df2c98c2dd28798a)
