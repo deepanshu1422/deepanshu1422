@@ -3,7 +3,7 @@
 I am a senior full-stack and AI engineer with 8+ years of experience, including freelance work during my degree. I build web apps, APIs, LLM agents, document search (RAG) and MCP servers with TypeScript, Python, React, Next.js, Node.js, PostgreSQL, Redis and AWS. I work remotely from India.
 
 **Now:** I build AI agents and integrations for a US payroll tax platform: an agent that fills state tax registration forms (tested on 36 state websites), an MCP server with 37 tools, and integrations with 12 state tax systems.
-**Before:** co-founder of 30DaysCoding (120,000+ learners), backend engineer at MakeMyTrip (train booking services handling 100,000+ requests per minute), and intern at Alibaba Cloud, where I made PostgreSQL disk reads and writes 6.5% faster.
+**Before:** co-founder of 30DaysCoding (120,000+ learners), backend engineer at MakeMyTrip (train booking services in Python, Django, Kafka and Redis, handling 100,000+ requests per minute), and intern at Alibaba Cloud, where I made PostgreSQL disk reads and writes 6.5% faster.
 
 #### Projects you can try
 
@@ -18,7 +18,10 @@ I am a senior full-stack and AI engineer with 8+ years of experience, including 
 #### Open source
 
 - [List of open-source internships and programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs): 5,200+ stars
-- 20 merged pull requests in AI agent projects: [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (12, fixes for restarts, backups and updates), [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (5, network isolation and clean shutdown) and [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (3, approval state and a server rendering fix). One example: [several schedules per routine](https://github.com/elie222/rakazo/pull/217) in Rakazo
+- 20 merged pull requests in AI agent projects:
+  - [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 12 merged. Fixes for restarts, backups and updates
+  - [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 5 merged. Network isolation and clean shutdown. Example: [several schedules per routine](https://github.com/elie222/rakazo/pull/217)
+  - [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged): 3 merged. Approval state and a server rendering fix
 
 #### Contact
 
