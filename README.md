@@ -18,7 +18,7 @@ I am a senior full-stack and AI engineer with 8+ years of experience, including 
 #### Open source
 
 - [List of open-source internships and programs](https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs): 5,200+ stars
-- 20 merged pull requests in AI agent projects: [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (12), [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (5) and [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (3). One example: [several schedules per routine](https://github.com/elie222/rakazo/pull/217) in Rakazo
+- 20 merged pull requests in AI agent projects: [DreamShift](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (12, fixes for restarts, backups and updates), [Rakazo](https://github.com/elie222/rakazo/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (5, network isolation and clean shutdown) and [AIConnect](https://github.com/tensorpass/aiconnect/pulls?q=is%3Apr+author%3Adeepanshu1422+is%3Amerged) (3). One example: [several schedules per routine](https://github.com/elie222/rakazo/pull/217) in Rakazo
 
 #### Contact
 
