@@ -1,9 +1,9 @@
 ### Deepanshu Udhwani
 
-I am a senior full-stack and AI engineer with 8+ years of experience, including freelance work during my degree. I build web apps, APIs, AI agents, RAG and LLM features, and MCP servers with TypeScript, Python, React, Node.js, PostgreSQL and AWS. I work remotely from India.
+I am a senior full-stack and AI engineer with 8+ years of experience, including freelance work during my degree. I build web apps, APIs, AI agents, RAG and LLM features, and MCP servers with TypeScript, Python, React, Next.js, Node.js, PostgreSQL, Redis and AWS. I work remotely from India.
 
 **Now:** I build AI agents and integrations for a US payroll tax platform: an agent that fills state tax registration forms (tested on 36 state websites), an MCP server with 37 tools, and integrations with 12 state tax systems.
-**Before:** co-founder of 30DaysCoding (120,000+ learners), backend engineer at MakeMyTrip, and intern at Alibaba Cloud, where I worked on PostgreSQL.
+**Before:** co-founder of 30DaysCoding (120,000+ learners), backend engineer at MakeMyTrip (train booking services handling 100,000+ requests per minute), and intern at Alibaba Cloud, where I made PostgreSQL disk reads and writes 6.5% faster.
 
 #### Projects you can try
 
