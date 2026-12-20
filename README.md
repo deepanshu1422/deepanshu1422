@@ -2,7 +2,7 @@
 
 I am a senior full-stack and AI engineer with 8+ years of experience, including freelance work during my degree. I build web apps, APIs, AI agents, document search (RAG) and MCP servers, mostly in TypeScript and Python. I work remotely from India and overlap with US and EU hours.
 
-**Now:** I build AI agents and integrations for a US payroll tax platform: an agent that fills state tax registration forms (tested on 36 state websites), an MCP server with 37 tools, and integrations with 12 state tax systems.
+**Now:** at Tax Pilot, a US payroll tax platform, I build AI agents and integrations: an agent that fills state tax registration forms (tested on 36 state websites), an MCP server with 37 tools, and integrations with 12 state tax systems.
 **Before:** co-founder of 30DaysCoding (2023 to 2026, 120,000+ learners), backend engineer at MakeMyTrip (2021 to 2023, train booking services in Python, Django, Kafka and Redis, handling 100,000+ requests per minute), and intern at Alibaba Cloud (2020), where I made PostgreSQL disk reads and writes 6.5% faster.
 
 #### Projects you can try
