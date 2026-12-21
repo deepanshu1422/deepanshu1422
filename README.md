@@ -9,6 +9,7 @@ I am a senior full-stack and AI engineer with 8+ years of experience, including 
 
 | Project | What it does | Built with | Links |
 |---|---|---|---|
+| HiredFromAnywhere | Free help after a layoff: a first-week plan, remote listings with their location rules, scam checks | HTML, Python, Vercel | [site](https://hiredfromanywhere.vercel.app) |
 | Agent Triage Desk | Answers support tickets from a help center, shows its sources, and waits for a person to approve risky actions. On 40 hand-labelled tickets it chose the right category every time and the right severity 87.5% of the time | TypeScript, Mastra, RAG, LLM evaluation | [demo](https://agent-triage-desk.vercel.app) · [code](https://github.com/deepanshu1422/agent-triage-desk) · [video](https://youtu.be/dtYC3KSBCY8) |
 | Dev Match Ranker | Ranks developers against a job description and explains each ranking. Across 15 test briefs, 91% of its top-3 picks matched a person's picks. The same briefs are tested again on every code change | TypeScript, React, LLM | [demo](https://dev-match-ranker.vercel.app) · [code](https://github.com/deepanshu1422/dev-match-ranker) · [video](https://youtu.be/5Pz7_D3duB8) |
 | Manuscript Copilot | Finds continuity mistakes in a book and quotes the lines that prove them | Vue 3, Node.js | [demo](https://manuscript-copilot.vercel.app) · [code](https://github.com/deepanshu1422/manuscript-copilot) · [video](https://youtu.be/FeDk80G9_Jg) |
@@ -29,4 +30,4 @@ TypeScript, Python, Go, SQL, React, Next.js, Node.js, FastAPI, Django, PostgreSQ
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/deepanshu-udhwani) · [deepanshu1422@gmail.com](mailto:deepanshu1422@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~01df2c98c2dd28798a)
+[deepanshu.org](https://deepanshu.org) · [LinkedIn](https://www.linkedin.com/in/deepanshu-udhwani) · [deepanshu1422@gmail.com](mailto:deepanshu1422@gmail.com) · [Upwork](https://www.upwork.com/freelancers/~01df2c98c2dd28798a)
